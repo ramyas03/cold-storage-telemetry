@@ -1,0 +1,144 @@
+{
+  "packets": [
+    {
+      "case": "Genuine 4 C reading",
+      "packet": {
+        "reading": {
+          "sensor_id": "fridge-01",
+          "sequence": 1,
+          "timestamp": "2026-10-28T14:25:21+00:00",
+          "temperature_c": 4
+        },
+        "signature": "bdd2f49b8144f75a4fd2782260c59e9e58a8ca44e7beb022523b2a6d66ca5df27f01d3e58392d47a9e63aac50d6c6201dbca93bf291446119e8319e56d604409"
+      }
+    },
+    {
+      "case": "Changed 12 C to 4 C",
+      "packet": {
+        "reading": {
+          "sensor_id": "fridge-01",
+          "sequence": 2,
+          "timestamp": "2026-10-28T14:25:21+00:00",
+          "temperature_c": 4
+        },
+        "signature": "cd07fdb88c562f3396b9597a9b200b5defb8f35e0d58b79af80b15fe9fd0cd8556edc1c9669f083d76d8e31648e5fa1e118a68be56dd754cd2d981d8648a9f04"
+      }
+    },
+    {
+      "case": "Original signed 12 C reading",
+      "packet": {
+        "reading": {
+          "sensor_id": "fridge-01",
+          "sequence": 2,
+          "timestamp": "2026-10-28T14:25:21+00:00",
+          "temperature_c": 12
+        },
+        "signature": "cd07fdb88c562f3396b9597a9b200b5defb8f35e0d58b79af80b15fe9fd0cd8556edc1c9669f083d76d8e31648e5fa1e118a68be56dd754cd2d981d8648a9f04"
+      }
+    },
+    {
+      "case": "Replay of first reading",
+      "packet": {
+        "reading": {
+          "sensor_id": "fridge-01",
+          "sequence": 1,
+          "timestamp": "2026-10-28T14:25:21+00:00",
+          "temperature_c": 4
+        },
+        "signature": "bdd2f49b8144f75a4fd2782260c59e9e58a8ca44e7beb022523b2a6d66ca5df27f01d3e58392d47a9e63aac50d6c6201dbca93bf291446119e8319e56d604409"
+      }
+    },
+    {
+      "case": "Unknown sensor",
+      "packet": {
+        "reading": {
+          "sensor_id": "unknown-01",
+          "sequence": 1,
+          "timestamp": "2026-10-28T14:25:21+00:00",
+          "temperature_c": 4
+        },
+        "signature": "9a836b23534082794db7237489a92a190e308f7e1fbdb105c2ca22ccd210d67f2729b2126baac441a287474bcefc76b9fc3c0ef8a6f5a016cb4d6dd4b4186404"
+      }
+    },
+    {
+      "case": "Forged known sensor identity",
+      "packet": {
+        "reading": {
+          "sensor_id": "fridge-01",
+          "sequence": 1,
+          "timestamp": "2026-10-28T14:25:21+00:00",
+          "temperature_c": 4
+        },
+        "signature": "57ebd553dcfd66fc306a148b3fa49b974f0c126d2fb5091de02d9deeff23456addbe7b7201f1cc7116dd0896ce19655388b60096e32f5e0fcd2639e7b5bcb506"
+      }
+    }
+  ],
+  "ledger_edits": [
+    {
+      "case": "Changed ledger temperature",
+      "records": [
+        {
+          "index": 1,
+          "packet": {
+            "reading": {
+              "sensor_id": "fridge-01",
+              "sequence": 1,
+              "timestamp": "2026-10-28T14:25:21+00:00",
+              "temperature_c": 4
+            },
+            "signature": "bdd2f49b8144f75a4fd2782260c59e9e58a8ca44e7beb022523b2a6d66ca5df27f01d3e58392d47a9e63aac50d6c6201dbca93bf291446119e8319e56d604409"
+          },
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "851d7169afb1b4a2f6aa8b8a9c78459595d39c179b3444077f4eabc02c376fe5"
+        },
+        {
+          "index": 2,
+          "packet": {
+            "reading": {
+              "sensor_id": "fridge-01",
+              "sequence": 2,
+              "timestamp": "2026-10-28T14:25:21+00:00",
+              "temperature_c": 4
+            },
+            "signature": "cd07fdb88c562f3396b9597a9b200b5defb8f35e0d58b79af80b15fe9fd0cd8556edc1c9669f083d76d8e31648e5fa1e118a68be56dd754cd2d981d8648a9f04"
+          },
+          "previous_hash": "851d7169afb1b4a2f6aa8b8a9c78459595d39c179b3444077f4eabc02c376fe5",
+          "hash": "d6242177e175f3746b1d79ab3ce75c95a4ab35342e3c92bad31fcede7f50e485"
+        }
+      ]
+    },
+    {
+      "case": "Changed ledger and recomputed hash",
+      "records": [
+        {
+          "index": 1,
+          "packet": {
+            "reading": {
+              "sensor_id": "fridge-01",
+              "sequence": 1,
+              "timestamp": "2026-10-28T14:25:21+00:00",
+              "temperature_c": 4
+            },
+            "signature": "bdd2f49b8144f75a4fd2782260c59e9e58a8ca44e7beb022523b2a6d66ca5df27f01d3e58392d47a9e63aac50d6c6201dbca93bf291446119e8319e56d604409"
+          },
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "hash": "851d7169afb1b4a2f6aa8b8a9c78459595d39c179b3444077f4eabc02c376fe5"
+        },
+        {
+          "index": 2,
+          "packet": {
+            "reading": {
+              "sensor_id": "fridge-01",
+              "sequence": 2,
+              "timestamp": "2026-10-28T14:25:21+00:00",
+              "temperature_c": 4
+            },
+            "signature": "cd07fdb88c562f3396b9597a9b200b5defb8f35e0d58b79af80b15fe9fd0cd8556edc1c9669f083d76d8e31648e5fa1e118a68be56dd754cd2d981d8648a9f04"
+          },
+          "previous_hash": "851d7169afb1b4a2f6aa8b8a9c78459595d39c179b3444077f4eabc02c376fe5",
+          "hash": "ba6475d989d1c10ab68fc16595f7e4b17d9adb50407486a80c3847d7f5e245c1"
+        }
+      ]
+    }
+  ]
+}

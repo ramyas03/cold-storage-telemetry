@@ -1,0 +1,15 @@
+COLD STORAGE EVALUATION
+Illustrative temperature range: 2 to 8 C
+
+PASS | Genuine 4 C reading: ACCEPTED - IN RANGE
+PASS | Changed 12 C to 4 C: REJECTED - Invalid signature
+PASS | Original signed 12 C reading: ACCEPTED - TEMPERATURE WARNING
+PASS | Replay of first reading: REJECTED - Replayed or out-of-order reading
+PASS | Unknown sensor: REJECTED - Unknown sensor
+PASS | Forged known sensor identity: REJECTED - Invalid signature
+PASS | Changed ledger temperature: REJECTED - Record hash mismatch
+PASS | Changed ledger and recomputed hash: REJECTED - Invalid signature
+
+Packets: 2 accepted, 4 rejected
+Original ledger verified: 2 signed records
+All 8 evaluation cases: PASS

@@ -1,0 +1,9 @@
+{
+  "reading": {
+    "sensor_id": "fridge-01",
+    "sequence": 1,
+    "timestamp": "2026-10-28T14:25:21+00:00",
+    "temperature_c": 4
+  },
+  "signature": "bdd2f49b8144f75a4fd2782260c59e9e58a8ca44e7beb022523b2a6d66ca5df27f01d3e58392d47a9e63aac50d6c6201dbca93bf291446119e8319e56d604409"
+}

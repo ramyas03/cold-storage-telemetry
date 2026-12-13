@@ -1,0 +1,67 @@
+{
+  "python_version": "3.14.6",
+  "cryptography_version": "50.0.2",
+  "cases": [
+    {
+      "case": "Genuine 4 C reading",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "reason": "IN RANGE",
+      "passed": true
+    },
+    {
+      "case": "Changed 12 C to 4 C",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "reason": "Invalid signature",
+      "passed": true
+    },
+    {
+      "case": "Original signed 12 C reading",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "reason": "TEMPERATURE WARNING",
+      "passed": true
+    },
+    {
+      "case": "Replay of first reading",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "reason": "Replayed or out-of-order reading",
+      "passed": true
+    },
+    {
+      "case": "Unknown sensor",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "reason": "Unknown sensor",
+      "passed": true
+    },
+    {
+      "case": "Forged known sensor identity",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "reason": "Invalid signature",
+      "passed": true
+    },
+    {
+      "case": "Changed ledger temperature",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "reason": "Record hash mismatch",
+      "passed": true
+    },
+    {
+      "case": "Changed ledger and recomputed hash",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "reason": "Invalid signature",
+      "passed": true
+    }
+  ],
+  "accepted_packets": 2,
+  "rejected_packets": 4,
+  "ledger_records": 2,
+  "ledger_verified": true,
+  "all_passed": true
+}
